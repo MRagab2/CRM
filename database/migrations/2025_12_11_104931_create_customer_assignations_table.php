@@ -10,7 +10,7 @@ return new class extends Migration {
      */
     public function up(): void
     {
-        Schema::create('customers_assignation', function (Blueprint $table) {
+        Schema::create('customer_assignations', function (Blueprint $table) {
             $table->id();
             $table->unsignedBigInteger('customer_id');
             $table->unsignedBigInteger('employee_id'); 
@@ -27,6 +27,6 @@ return new class extends Migration {
      */
     public function down(): void
     {
-        Schema::dropIfExists('customers_assignation');
+        Schema::dropIfExists('customer_assignations');
     }
 };
