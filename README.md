@@ -31,7 +31,6 @@ php artisan migrate
 
 ```bash
 npm install
-npm run dev
 ```
 
 6. Serve the application locally:
