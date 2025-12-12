@@ -40,7 +40,6 @@
                 <select name="role" class="form-select">
                     <option value="employee" {{ old('role') == 'employee' ? 'selected' : '' }}>Employee</option>
                     <option value="customer" {{ old('role') == 'customer' ? 'selected' : '' }}>Customer</option>
-                    <option value="admin" {{ old('role') == 'admin' ? 'selected' : '' }}>Admin</option>
                 </select>
             </div>
 
